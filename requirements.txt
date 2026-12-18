@@ -1,0 +1,34 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pydantic-settings>=2.3
+python-jose[cryptography]>=3.3
+httpx>=0.27
+python-multipart>=0.0.9
+
+# Agent orchestration
+langgraph>=0.2.60
+langgraph-checkpoint-sqlite>=2.0      # swap for langgraph-checkpoint-postgres in production
+aiosqlite
+langchain>=0.3
+langchain-core>=0.3
+langchain-google-genai>=2.0            # Gemini chat/STT
+langchain-openai>=0.3                   # OpenAI chat model
+
+# Voice
+edge-tts>=7.0
+
+# RAG
+llama-index-core>=0.11
+llama-index-embeddings-openai         # OpenAI embeddings
+llama-index-vector-stores-chroma       # swap for pgvector / qdrant in production
+chromadb
+pypdf                                  # PDF loading via SimpleDirectoryReader
+pymupdf                                # better Arabic PDF text extraction
+docx2txt                               # .docx loading
+
+# Payments
+stripe>=10
+
+# Tests
+pytest>=8

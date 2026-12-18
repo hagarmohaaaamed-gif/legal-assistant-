@@ -1,0 +1,4744 @@
+{
+  "lawyers": [
+    {
+      "name": "حسن عزالدين الخرطبيل",
+      "gender": "male",
+      "country_code": "966",
+      "city": "بريدة",
+      "region": "القصيم",
+      "rate": 5,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "القضايا الإدارية وديوان المظالم"
+    },
+    {
+      "name": "عبدالله سلطان عبدالله",
+      "gender": "male",
+      "country_code": "966",
+      "city": "المدينة المنورة",
+      "region": "المدينة المنورة",
+      "rate": 1,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "قضايا تجارية وشركات"
+    },
+    {
+      "name": "منار ياسين محمد",
+      "gender": "female",
+      "country_code": "966",
+      "city": "الرياض",
+      "region": "الرياض",
+      "rate": 0,
+      "available": false,
+      "account_status": "نشط",
+      "specialization": "قضايا العقارات والتعويضات"
+    },
+    {
+      "name": "نورة تركي ناصر",
+      "gender": "female",
+      "country_code": "966",
+      "city": "الرياض",
+      "region": "الرياض",
+      "rate": 0,
+      "available": true,
+      "account_status": "غير مكتمل",
+      "specialization": "القضايا العمالية ومنازعات العمال"
+    },
+    {
+      "name": "محمود مجدي محمد",
+      "gender": "male",
+      "country_code": "966",
+      "city": "الرياض",
+      "region": "الرياض",
+      "rate": 3.8,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "القضايا الإدارية وديوان المظالم"
+    },
+    {
+      "name": "ولاء جاد غز",
+      "gender": "female",
+      "country_code": "966",
+      "city": "المدينة المنورة",
+      "region": "المدينة المنورة",
+      "rate": 0,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "القضايا العمالية ومنازعات العمال"
+    },
+    {
+      "name": "محمد تركي المطيري",
+      "gender": "male",
+      "country_code": "966",
+      "city": "بريدة",
+      "region": "القصيم",
+      "rate": 0,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "قضايا تجارية وشركات"
+    },
+    {
+      "name": "حسن عزالدين المالكي",
+      "gender": "male",
+      "country_code": "966",
+      "city": "الرياض",
+      "region": "الرياض",
+      "rate": 5,
+      "available": false,
+      "account_status": "غير مكتمل",
+      "specialization": "الأحوال الشخصية"
+    },
+    {
+      "name": "ناصر ماجد السبيعي",
+      "gender": "male",
+      "country_code": "966",
+      "city": "عنيزة",
+      "region": "القصيم",
+      "rate": 2.4,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "القضايا الجنائية"
+    },
+    {
+      "name": "منال ياسين العلي",
+      "gender": "female",
+      "country_code": "966",
+      "city": "المدينة المنورة",
+      "region": "المدينة المنورة",
+      "rate": 3.8,
+      "available": false,
+      "account_status": "نشط",
+      "specialization": "القضايا الإدارية وديوان المظالم"
+    },
+    {
+      "name": "وليد أحمد المطيري",
+      "gender": "male",
+      "country_code": "966",
+      "city": "المدينة المنورة",
+      "region": "المدينة المنورة",
+      "rate": 3.7,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "القضايا الشرعية"
+    },
+    {
+      "name": "ناصر حامد الناصر",
+      "gender": "male",
+      "country_code": "966",
+      "city": "بريدة",
+      "region": "القصيم",
+      "rate": 4.4,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "قضايا الهجرة والإقامة"
+    },
+    {
+      "name": "حسن محمد السعيد",
+      "gender": "male",
+      "country_code": "966",
+      "city": "خميس مشيط",
+      "region": "عسير",
+      "rate": 4,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "قضايا التأمين والمطالبات"
+    },
+    {
+      "name": "دلال تركي الحربي",
+      "gender": "female",
+      "country_code": "966",
+      "city": "بريدة",
+      "region": "القصيم",
+      "rate": 2.6,
+      "available": false,
+      "account_status": "موقوف",
+      "specialization": "القضايا العمالية ومنازعات العمال"
+    },
+    {
+      "name": "أنس مجدي الشمري",
+      "gender": "male",
+      "country_code": "966",
+      "city": "جدة",
+      "region": "مكة المكرمة",
+      "rate": 3.4,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "الملكية الفكرية والعلامات التجارية"
+    },
+    {
+      "name": "نورة بندر الناصر",
+      "gender": "female",
+      "country_code": "966",
+      "city": "المدينة المنورة",
+      "region": "المدينة المنورة",
+      "rate": 2,
+      "available": false,
+      "account_status": "موقوف",
+      "specialization": "الملكية الفكرية والعلامات التجارية"
+    },
+    {
+      "name": "علي عزالدين اليحيى",
+      "gender": "male",
+      "country_code": "966",
+      "city": "الخبر",
+      "region": "الشرقية",
+      "rate": 1.6,
+      "available": false,
+      "account_status": "غير مكتمل",
+      "specialization": "قضايا الهجرة والإقامة"
+    },
+    {
+      "name": "كريم عزالدين العتيبي",
+      "gender": "male",
+      "country_code": "966",
+      "city": "الطائف",
+      "region": "مكة المكرمة",
+      "rate": 2,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "قضايا المرور والحوادث"
+    },
+    {
+      "name": "فهد مجدي الأحمد",
+      "gender": "male",
+      "country_code": "966",
+      "city": "مكة المكرمة",
+      "region": "مكة المكرمة",
+      "rate": 1.7,
+      "available": false,
+      "account_status": "غير مكتمل",
+      "specialization": "قضايا البنوك والتمويل"
+    },
+    {
+      "name": "رنا حامد اليحيى",
+      "gender": "female",
+      "country_code": "966",
+      "city": "الظهران",
+      "region": "الشرقية",
+      "rate": 3.1,
+      "available": false,
+      "account_status": "موقوف",
+      "specialization": "قضايا تجارية وشركات"
+    },
+    {
+      "name": "حسن أحمد السبيعي",
+      "gender": "male",
+      "country_code": "966",
+      "city": "الرياض",
+      "region": "الرياض",
+      "rate": 0,
+      "available": false,
+      "account_status": "غير مكتمل",
+      "specialization": "القضايا الشرعية"
+    },
+    {
+      "name": "حسن أحمد القحطاني",
+      "gender": "male",
+      "country_code": "966",
+      "city": "خميس مشيط",
+      "region": "عسير",
+      "rate": 3.9,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "قضايا المرور والحوادث"
+    },
+    {
+      "name": "جواهر مجدي السعيد",
+      "gender": "female",
+      "country_code": "966",
+      "city": "نجران",
+      "region": "نجران",
+      "rate": 4.5,
+      "available": false,
+      "account_status": "نشط",
+      "specialization": "القضايا الإدارية وديوان المظالم"
+    },
+    {
+      "name": "خالد سلطان الناصر",
+      "gender": "male",
+      "country_code": "966",
+      "city": "خميس مشيط",
+      "region": "عسير",
+      "rate": 2,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "الأحوال الشخصية"
+    },
+    {
+      "name": "جواهر أحمد الرشيد",
+      "gender": "female",
+      "country_code": "966",
+      "city": "عرعر",
+      "region": "الحدود الشمالية",
+      "rate": 4,
+      "available": false,
+      "account_status": "نشط",
+      "specialization": "الملكية الفكرية والعلامات التجارية"
+    },
+    {
+      "name": "محمود محمد الغامدي",
+      "gender": "male",
+      "country_code": "966",
+      "city": "حائل",
+      "region": "حائل",
+      "rate": 4.8,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "قضايا الهجرة والإقامة"
+    },
+    {
+      "name": "دلال حسن الشهري",
+      "gender": "female",
+      "country_code": "966",
+      "city": "الظهران",
+      "region": "الشرقية",
+      "rate": 0,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "الملكية الفكرية والعلامات التجارية"
+    },
+    {
+      "name": "خالد عزالدين الشمري",
+      "gender": "male",
+      "country_code": "966",
+      "city": "الخبر",
+      "region": "الشرقية",
+      "rate": 3.3,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "التحكيم وتسوية المنازعات"
+    },
+    {
+      "name": "فهد ماجد الخرطبيل",
+      "gender": "male",
+      "country_code": "966",
+      "city": "ينبع",
+      "region": "المدينة المنورة",
+      "rate": 2.3,
+      "available": false,
+      "account_status": "غير مكتمل",
+      "specialization": "الأحوال الشخصية"
+    },
+    {
+      "name": "عائشة بندر البقمي",
+      "gender": "female",
+      "country_code": "966",
+      "city": "أبها",
+      "region": "عسير",
+      "rate": 3.3,
+      "available": true,
+      "account_status": "نشط",
+      "specialization": "قضايا تجارية وشركات"
+    },
+    {
+      "name": "أحمد العتيبي 1",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة الرياض بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد القحطاني 2",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة الرياض بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد الشمري 3",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة الرياض بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد الدوسري 4",
+      "specialization": "الأحوال الشخصية",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة الرياض بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله الغامدي 5",
+      "specialization": "القضايا الجنائية",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة الرياض بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة الشهري 6",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة الرياض بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة المطيري 7",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة الرياض بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم الحربي 8",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة الرياض بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق السبيعي 9",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة الرياض بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف الزهراني 10",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة الرياض بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر المصري 11",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة الرياض بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى الشافعي 12",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة الرياض بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى المنصور 13",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة الرياض بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند العلي 14",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة الرياض بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان الهاشمي 15",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "الرياض",
+      "region": "منطقة الرياض",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة الرياض بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل سالم 16",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة جدة بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد إبراهيم 17",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة جدة بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن عبدالرحمن 18",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة جدة بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي العتيبي 19",
+      "specialization": "الأحوال الشخصية",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة جدة بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم القحطاني 20",
+      "specialization": "القضايا الجنائية",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة جدة بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد الدوسري 21",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة جدة بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد الغامدي 22",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة جدة بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد الشهري 23",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة جدة بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد المطيري 24",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة جدة بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله الحربي 25",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة جدة بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة السبيعي 26",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة جدة بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة الزهراني 27",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة جدة بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم المصري 28",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة جدة بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق الشافعي 29",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة جدة بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف المنصور 30",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "جدة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة جدة بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر العلي 31",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة الدمام بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى الهاشمي 32",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة الدمام بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى سالم 33",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة الدمام بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند إبراهيم 34",
+      "specialization": "الأحوال الشخصية",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة الدمام بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان عبدالرحمن 35",
+      "specialization": "القضايا الجنائية",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة الدمام بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل العتيبي 36",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة الدمام بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد القحطاني 37",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة الدمام بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن الشمري 38",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة الدمام بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي الدوسري 39",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة الدمام بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم الغامدي 40",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة الدمام بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد المطيري 41",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة الدمام بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد الحربي 42",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة الدمام بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد السبيعي 43",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة الدمام بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد الزهراني 44",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة الدمام بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله المصري 45",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "الدمام",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة الدمام بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة الشافعي 46",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة الخبر بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة المنصور 47",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة الخبر بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم العلي 48",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة الخبر بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق الهاشمي 49",
+      "specialization": "الأحوال الشخصية",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة الخبر بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف سالم 50",
+      "specialization": "القضايا الجنائية",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة الخبر بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر إبراهيم 51",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة الخبر بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى عبدالرحمن 52",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة الخبر بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى العتيبي 53",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة الخبر بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند القحطاني 54",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة الخبر بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان الشمري 55",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة الخبر بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل الدوسري 56",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة الخبر بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد الغامدي 57",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة الخبر بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن الشهري 58",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة الخبر بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي المطيري 59",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة الخبر بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم الحربي 60",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "الخبر",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة الخبر بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد الزهراني 61",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة مكة المكرمة بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد المصري 62",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة مكة المكرمة بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد الشافعي 63",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة مكة المكرمة بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد المنصور 64",
+      "specialization": "الأحوال الشخصية",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة مكة المكرمة بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله العلي 65",
+      "specialization": "القضايا الجنائية",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة مكة المكرمة بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة الهاشمي 66",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة مكة المكرمة بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة سالم 67",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة مكة المكرمة بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم إبراهيم 68",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة مكة المكرمة بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق عبدالرحمن 69",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة مكة المكرمة بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف العتيبي 70",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة مكة المكرمة بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر القحطاني 71",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة مكة المكرمة بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى الشمري 72",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة مكة المكرمة بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى الدوسري 73",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة مكة المكرمة بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند الغامدي 74",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة مكة المكرمة بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان الشهري 75",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "مكة المكرمة",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة مكة المكرمة بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل المطيري 76",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة المدينة المنورة بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد الحربي 77",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة المدينة المنورة بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن السبيعي 78",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة المدينة المنورة بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي الزهراني 79",
+      "specialization": "الأحوال الشخصية",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة المدينة المنورة بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم المصري 80",
+      "specialization": "القضايا الجنائية",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة المدينة المنورة بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد المنصور 81",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة المدينة المنورة بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد العلي 82",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة المدينة المنورة بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد الهاشمي 83",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة المدينة المنورة بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد سالم 84",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة المدينة المنورة بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله إبراهيم 85",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة المدينة المنورة بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة عبدالرحمن 86",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة المدينة المنورة بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة العتيبي 87",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة المدينة المنورة بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم القحطاني 88",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة المدينة المنورة بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق الشمري 89",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة المدينة المنورة بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف الدوسري 90",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "المدينة المنورة",
+      "region": "منطقة المدينة المنورة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة المدينة المنورة بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر الغامدي 91",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة الطائف بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى الشهري 92",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة الطائف بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى المطيري 93",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة الطائف بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند الحربي 94",
+      "specialization": "الأحوال الشخصية",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة الطائف بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان السبيعي 95",
+      "specialization": "القضايا الجنائية",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة الطائف بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل الزهراني 96",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة الطائف بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد المصري 97",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة الطائف بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن الشافعي 98",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة الطائف بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي المنصور 99",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة الطائف بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم العلي 100",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة الطائف بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد سالم 101",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة الطائف بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد إبراهيم 102",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة الطائف بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد عبدالرحمن 103",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة الطائف بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد العتيبي 104",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة الطائف بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله القحطاني 105",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "الطائف",
+      "region": "منطقة مكة المكرمة",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة الطائف بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة الشمري 106",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة تبوك بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة الدوسري 107",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة تبوك بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم الغامدي 108",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة تبوك بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق الشهري 109",
+      "specialization": "الأحوال الشخصية",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة تبوك بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف المطيري 110",
+      "specialization": "القضايا الجنائية",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة تبوك بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر الحربي 111",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة تبوك بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى السبيعي 112",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة تبوك بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى الزهراني 113",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة تبوك بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند المصري 114",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة تبوك بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان الشافعي 115",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة تبوك بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل المنصور 116",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة تبوك بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد العلي 117",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة تبوك بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن الهاشمي 118",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة تبوك بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي سالم 119",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة تبوك بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم إبراهيم 120",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "تبوك",
+      "region": "منطقة تبوك",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة تبوك بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد العتيبي 121",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة أبها بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد القحطاني 122",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة أبها بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد الشمري 123",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة أبها بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد الدوسري 124",
+      "specialization": "الأحوال الشخصية",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة أبها بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله الغامدي 125",
+      "specialization": "القضايا الجنائية",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة أبها بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة الشهري 126",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة أبها بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة المطيري 127",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة أبها بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم الحربي 128",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة أبها بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق السبيعي 129",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة أبها بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف الزهراني 130",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة أبها بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر المصري 131",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة أبها بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى الشافعي 132",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة أبها بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى المنصور 133",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة أبها بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند العلي 134",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة أبها بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان الهاشمي 135",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "أبها",
+      "region": "منطقة عسير",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة أبها بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل سالم 136",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة القصيم بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد إبراهيم 137",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة القصيم بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن عبدالرحمن 138",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة القصيم بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي العتيبي 139",
+      "specialization": "الأحوال الشخصية",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة القصيم بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم القحطاني 140",
+      "specialization": "القضايا الجنائية",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة القصيم بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد الدوسري 141",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة القصيم بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد الغامدي 142",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة القصيم بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد الشهري 143",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة القصيم بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد المطيري 144",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة القصيم بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله الحربي 145",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة القصيم بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة السبيعي 146",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة القصيم بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة الزهراني 147",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة القصيم بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم المصري 148",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة القصيم بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق الشافعي 149",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة القصيم بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف المنصور 150",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "القصيم",
+      "region": "منطقة القصيم",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة القصيم بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر العلي 151",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة حائل بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى الهاشمي 152",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة حائل بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى سالم 153",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة حائل بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند إبراهيم 154",
+      "specialization": "الأحوال الشخصية",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة حائل بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان عبدالرحمن 155",
+      "specialization": "القضايا الجنائية",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة حائل بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل العتيبي 156",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة حائل بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد القحطاني 157",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة حائل بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن الشمري 158",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة حائل بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي الدوسري 159",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة حائل بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم الغامدي 160",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة حائل بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد المطيري 161",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة حائل بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد الحربي 162",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة حائل بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد السبيعي 163",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة حائل بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد الزهراني 164",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة حائل بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله المصري 165",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "حائل",
+      "region": "منطقة حائل",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة حائل بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة الشافعي 166",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة جازان بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة المنصور 167",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة جازان بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم العلي 168",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة جازان بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق الهاشمي 169",
+      "specialization": "الأحوال الشخصية",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة جازان بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف سالم 170",
+      "specialization": "القضايا الجنائية",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة جازان بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر إبراهيم 171",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة جازان بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى عبدالرحمن 172",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة جازان بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى العتيبي 173",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة جازان بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند القحطاني 174",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة جازان بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان الشمري 175",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة جازان بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل الدوسري 176",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة جازان بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد الغامدي 177",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة جازان بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن الشهري 178",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة جازان بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي المطيري 179",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة جازان بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم الحربي 180",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "جازان",
+      "region": "منطقة جازان",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة جازان بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد الزهراني 181",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة الأحساء بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد المصري 182",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة الأحساء بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد الشافعي 183",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة الأحساء بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد المنصور 184",
+      "specialization": "الأحوال الشخصية",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة الأحساء بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله العلي 185",
+      "specialization": "القضايا الجنائية",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة الأحساء بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة الهاشمي 186",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة الأحساء بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة سالم 187",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة الأحساء بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم إبراهيم 188",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة الأحساء بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق عبدالرحمن 189",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة الأحساء بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف العتيبي 190",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة الأحساء بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر القحطاني 191",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة الأحساء بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى الشمري 192",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة الأحساء بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى الدوسري 193",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة الأحساء بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند الغامدي 194",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة الأحساء بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان الشهري 195",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "الأحساء",
+      "region": "المنطقة الشرقية",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة الأحساء بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل المطيري 196",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة القاهرة بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد الحربي 197",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة القاهرة بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن السبيعي 198",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة القاهرة بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي الزهراني 199",
+      "specialization": "الأحوال الشخصية",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة القاهرة بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم المصري 200",
+      "specialization": "القضايا الجنائية",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة القاهرة بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد المنصور 201",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة القاهرة بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد العلي 202",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة القاهرة بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد الهاشمي 203",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة القاهرة بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد سالم 204",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة القاهرة بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله إبراهيم 205",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة القاهرة بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة عبدالرحمن 206",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة القاهرة بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة العتيبي 207",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة القاهرة بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم القحطاني 208",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة القاهرة بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق الشمري 209",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة القاهرة بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف الدوسري 210",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "القاهرة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة القاهرة بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر الغامدي 211",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة الجيزة بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى الشهري 212",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة الجيزة بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى المطيري 213",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة الجيزة بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند الحربي 214",
+      "specialization": "الأحوال الشخصية",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة الجيزة بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان السبيعي 215",
+      "specialization": "القضايا الجنائية",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة الجيزة بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل الزهراني 216",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة الجيزة بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد المصري 217",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة الجيزة بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن الشافعي 218",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة الجيزة بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي المنصور 219",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة الجيزة بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم العلي 220",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة الجيزة بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد سالم 221",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة الجيزة بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد إبراهيم 222",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة الجيزة بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد عبدالرحمن 223",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة الجيزة بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد العتيبي 224",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة الجيزة بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله القحطاني 225",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "الجيزة",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة الجيزة بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة الشمري 226",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة الإسكندرية بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة الدوسري 227",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة الإسكندرية بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم الغامدي 228",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة الإسكندرية بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق الشهري 229",
+      "specialization": "الأحوال الشخصية",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة الإسكندرية بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف المطيري 230",
+      "specialization": "القضايا الجنائية",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة الإسكندرية بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر الحربي 231",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة الإسكندرية بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى السبيعي 232",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة الإسكندرية بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى الزهراني 233",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة الإسكندرية بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند المصري 234",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة الإسكندرية بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان الشافعي 235",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة الإسكندرية بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل المنصور 236",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة الإسكندرية بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد العلي 237",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة الإسكندرية بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن الهاشمي 238",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة الإسكندرية بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي سالم 239",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة الإسكندرية بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم إبراهيم 240",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "الإسكندرية",
+      "region": "مصر",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة الإسكندرية بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد العتيبي 241",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة دبي بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد القحطاني 242",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة دبي بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد الشمري 243",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة دبي بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد الدوسري 244",
+      "specialization": "الأحوال الشخصية",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة دبي بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله الغامدي 245",
+      "specialization": "القضايا الجنائية",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة دبي بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة الشهري 246",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة دبي بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة المطيري 247",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة دبي بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم الحربي 248",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة دبي بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق السبيعي 249",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة دبي بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف الزهراني 250",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة دبي بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عمر المصري 251",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة دبي بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ليلى الشافعي 252",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة دبي بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "منى المنصور 253",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 4,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة دبي بخبرة 4 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "هند العلي 254",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 5,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة دبي بخبرة 5 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سلطان الهاشمي 255",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "دبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 6,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة دبي بخبرة 6 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فيصل سالم 256",
+      "specialization": "القضايا العمالية ومنازعات العمال",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 7,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا العمالية ومنازعات العمال في مدينة أبوظبي بخبرة 7 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ماجد إبراهيم 257",
+      "specialization": "قضايا تجارية وشركات",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 8,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا تجارية وشركات في مدينة أبوظبي بخبرة 8 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "حسن عبدالرحمن 258",
+      "specialization": "قضايا العقارات والتعويضات",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 9,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا العقارات والتعويضات في مدينة أبوظبي بخبرة 9 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "رامي العتيبي 259",
+      "specialization": "الأحوال الشخصية",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 10,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في الأحوال الشخصية في مدينة أبوظبي بخبرة 10 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "كريم القحطاني 260",
+      "specialization": "القضايا الجنائية",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.6,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 11,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الجنائية في مدينة أبوظبي بخبرة 11 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "أحمد الدوسري 261",
+      "specialization": "القضايا الإدارية وديوان المظالم",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.7,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 12,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإدارية وديوان المظالم في مدينة أبوظبي بخبرة 12 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "محمد الغامدي 262",
+      "specialization": "قضايا البنوك والتمويل",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.8,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 13,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا البنوك والتمويل في مدينة أبوظبي بخبرة 13 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "خالد الشهري 263",
+      "specialization": "قضايا التأمين والمطالبات",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.9,
+      "hourly_rate": 500.0,
+      "consultation_fee_minor": 50000,
+      "years_experience": 14,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا التأمين والمطالبات في مدينة أبوظبي بخبرة 14 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "فهد المطيري 264",
+      "specialization": "الملكية الفكرية والعلامات التجارية",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 3.9,
+      "hourly_rate": 100.0,
+      "consultation_fee_minor": 10000,
+      "years_experience": 15,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في الملكية الفكرية والعلامات التجارية في مدينة أبوظبي بخبرة 15 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "عبدالله الحربي 265",
+      "specialization": "التحكيم وتسوية المنازعات",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.0,
+      "hourly_rate": 120.0,
+      "consultation_fee_minor": 12000,
+      "years_experience": 16,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في التحكيم وتسوية المنازعات في مدينة أبوظبي بخبرة 16 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "سارة السبيعي 266",
+      "specialization": "قضايا المرور والحوادث",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.1,
+      "hourly_rate": 150.0,
+      "consultation_fee_minor": 15000,
+      "years_experience": 17,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا المرور والحوادث في مدينة أبوظبي بخبرة 17 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "نورة الزهراني 267",
+      "specialization": "قضايا الهجرة والإقامة",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.2,
+      "hourly_rate": 200.0,
+      "consultation_fee_minor": 20000,
+      "years_experience": 18,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في قضايا الهجرة والإقامة في مدينة أبوظبي بخبرة 18 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "ريم المصري 268",
+      "specialization": "القضايا الإلكترونية والجرائم المعلوماتية",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.3,
+      "hourly_rate": 250.0,
+      "consultation_fee_minor": 25000,
+      "years_experience": 19,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الإلكترونية والجرائم المعلوماتية في مدينة أبوظبي بخبرة 19 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "طارق الشافعي 269",
+      "specialization": "القضايا الضريبية والزكوية",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.4,
+      "hourly_rate": 300.0,
+      "consultation_fee_minor": 30000,
+      "years_experience": 20,
+      "languages": [
+        "arabic"
+      ],
+      "bio": "محامٍ مرخص متخصص في القضايا الضريبية والزكوية في مدينة أبوظبي بخبرة 20 سنوات في الترافع والاستشارات وصياغة العقود."
+    },
+    {
+      "name": "يوسف المنصور 270",
+      "specialization": "صياغة ومراجعة العقود",
+      "city": "أبوظبي",
+      "region": "الإمارات",
+      "available": true,
+      "account_status": "نشط",
+      "rate": 4.5,
+      "hourly_rate": 400.0,
+      "consultation_fee_minor": 40000,
+      "years_experience": 3,
+      "languages": [
+        "arabic",
+        "english"
+      ],
+      "bio": "محامٍ مرخص متخصص في صياغة ومراجعة العقود في مدينة أبوظبي بخبرة 3 سنوات في الترافع والاستشارات وصياغة العقود."
+    }
+  ]
+}
