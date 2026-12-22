@@ -822,7 +822,7 @@
       <span class="call-timer" id="callTimer">00:00</span>
     </div>
     <div class="call-center">
-      <div class="call-orb-wrap">
+      <div class="call-orb-wrap" onclick="interruptAiSpeech()" style="cursor:pointer;" title="اضغط أو تكلّم لمقاطعة المساعد">
         <div class="call-ring"></div>
         <div class="call-ring"></div>
         <div class="call-orb" id="callOrb">⚖</div>
@@ -834,10 +834,7 @@
       <div class="call-status" id="callStatus">جاري الاتصال...</div>
     </div>
     <div class="call-controls">
-      <button class="call-talk-btn" id="callTalkBtn" onclick="toggleCallTurn()">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
-        تحدث الآن
-      </button>
+      <button class="call-talk-btn" id="callTalkBtn" style="display:none;" onclick="toggleCallTurn()"></button>
       <button class="call-end-btn" title="إنهاء المكالمة" onclick="closeVoiceCall()">✕</button>
     </div>
   </div>
@@ -857,10 +854,10 @@
     const globalAudio = document.getElementById("globalAudioPlayer");
 
     let mediaRecorder = null, audioChunks = [], isRecording = false, recTimer = null, recSeconds = 0;
-    let callWs = null, callStream = null, callAudioCtx = null, callAnalyser = null;
-    let callRecorder = null, callChunks = [], callVadRaf = null, callTimer = null, callSeconds = 0;
-    let callActive = false, callMuted = false, callBusy = false, callSpeakingDetected = false;
-    let callSpeechStart = 0, callSilenceStart = 0;
+    let callWs = null, callPc = null, callDc = null, callRemoteAudio = null, callStream = null, callAudioCtx = null, callAnalyser = null;
+    let callRecorder = null, callChunks = [], callVadRaf = null, callBargeRaf = null, callTimer = null, callSeconds = 0;
+    let callActive = false, callMuted = false, callBusy = false, callAiSpeaking = false, callSpeakingDetected = false;
+    let callSpeechStart = 0, callSilenceStart = 0, callGeneration = 0;
     let lastUserText = "";
 
     function toggleSidebar(force) {
@@ -884,19 +881,19 @@
           <h1>بماذا أساعدك في قضيتك اليوم؟</h1>
           <p>صف لي مشكلتك القانونية بإيجاز، أو أرفق مستنداً، وسأساعدك في تحديد الخدمة المناسبة وترشيح أنسب 3 محامين.</p>
           <div class="hero-grid">
-            <div class="hero-card" onclick="sendMsg('عندي مشكلة في عقد إيجار في جدة ومحتاج محامي عقارات')">
+            <div class="hero-card" onclick="sendMsg('عندي مشكلة في عقد إيجار أو عقار ومحتاج أفهم أعمل إيه')">
               <div class="hero-card-title">نزاع إيجار أو عقار</div>
               <div class="hero-card-sub">عقود إيجار، إخلاء، أو تعويضات عقارية</div>
             </div>
-            <div class="hero-card" onclick="sendMsg('تم فصلي من العمل فجأة في الرياض وأحتاج محامي عمالي')">
+            <div class="hero-card" onclick="sendMsg('عندي مشكلة في الشغل أو فصل تعسفي ومحتاج مساعدة')">
               <div class="hero-card-title">مشكلة عمالية</div>
               <div class="hero-card-sub">فصل تعسفي، مستحقات، أو عقود عمل</div>
             </div>
-            <div class="hero-card" onclick="sendMsg('أحتاج مراجعة عقد تجاري لشركة في القاهرة')">
+            <div class="hero-card" onclick="sendMsg('أحتاج مراجعة عقد تجاري ومش عارف أبدأ إزاي')">
               <div class="hero-card-title">مراجعة عقد تجاري</div>
               <div class="hero-card-sub">شركات، شراكات، ومطالبات مالية</div>
             </div>
-            <div class="hero-card" onclick="sendMsg('حد اخترق حسابي وبيهددني وأنا في دبي')">
+            <div class="hero-card" onclick="sendMsg('حد اخترق حسابي أو بيهددني إلكترونياً')">
               <div class="hero-card-title">جريمة إلكترونية</div>
               <div class="hero-card-sub">ابتزاز، اختراق، أو تشهير إلكتروني</div>
             </div>
@@ -1034,8 +1031,7 @@
     function renderDirective(d) {
       if (!d) return;
       setChips(d.suggested_replies || []);
-      const enabled = d.input_enabled !== false;
-      inputEl.disabled = !enabled; sendBtn.disabled = !enabled; micBtn.disabled = !enabled;
+      inputEl.disabled = false; sendBtn.disabled = false; micBtn.disabled = false;
 
       if (d.action === "SHOW_LAWYER_CARDS" && d.payload?.lawyers) {
         const row = document.createElement("div");
@@ -1043,14 +1039,24 @@
         d.payload.lawyers.forEach(l => {
           const card = document.createElement("div");
           card.className = "lawyer-card";
+          const dispVal = l.display_rate ?? l.hourly_rate;
+          const dispCurr = (l.display_currency || "SAR").toUpperCase();
+          const currLabel = dispCurr === "SAR" ? "ر.س" : dispCurr;
+          const rateText = dispVal ? `${dispVal} ${currLabel} / ساعة` : "";
+          const ratingText = Number(l.rating || 0).toFixed(1);
+          const cityText = (l.jurisdictions || []).join("، ");
           card.innerHTML = `
             <div>
               <div class="lawyer-name">${l.name}</div>
               <div class="lawyer-spec">${l.headline || (l.practice_areas || []).join("، ")}</div>
+              ${cityText ? `<div style="font-size:11.5px;color:#64748b;margin-top:2px;">📍 ${cityText}</div>` : ""}
               <div class="lawyer-reason">${l.reason || ""}</div>
             </div>
             <div class="lawyer-footer">
-              <span style="font-size:13px;font-weight:600;">⭐ ${l.rating || 0}</span>
+              <div style="display:flex;flex-direction:column;gap:2px;">
+                <span style="font-size:13px;font-weight:600;">⭐ ${ratingText}</span>
+                ${rateText ? `<span style="font-size:11.5px;color:#0f766e;font-weight:600;">${rateText}</span>` : ""}
+              </div>
               <div style="display:flex;gap:6px;">
                 <button class="profile-btn">عرض الملف</button>
                 <button class="select-btn">اختيار</button>
@@ -1081,12 +1087,24 @@
             <button class="pay-btn">دفع (تجريبي)</button>
           </div>
         `;
-        card.querySelector(".pay-btn").onclick = () => confirmOrder(order.order_id);
-        card.querySelector(".change-btn").onclick = () => sendMsg("أريد تعديل البحث واختيار محامٍ آخر");
+        card.querySelector(".pay-btn").onclick = (e) => confirmOrder(order.order_id, e.target);
+        card.querySelector(".change-btn").onclick = () => sendMsg("تغيير المحامي");
         messagesEl.appendChild(card);
       }
 
       if (d.action === "SHOW_CONFIRMATION") {
+        document.querySelectorAll(".cards-row .select-btn").forEach(btn => {
+          btn.disabled = true;
+          btn.style.opacity = "0.45";
+          btn.style.cursor = "not-allowed";
+          btn.textContent = "تم الحجز";
+        });
+        document.querySelectorAll(".checkout-card").forEach(cCard => {
+          const pBtn = cCard.querySelector(".pay-btn");
+          const chBtn = cCard.querySelector(".change-btn");
+          if (pBtn) { pBtn.disabled = true; pBtn.textContent = "تم الدفع ✓"; pBtn.style.opacity = "0.6"; }
+          if (chBtn) chBtn.style.display = "none";
+        });
         const lid = d.payload?.lawyer_id || d.payload?.order?.lawyer?.lawyer_id;
         const lname = d.payload?.order?.lawyer?.name || "المحامي";
         const card = document.createElement("div");
@@ -1148,6 +1166,7 @@
       threadId = tid;
       messagesEl.innerHTML = "";
       setChips([]);
+      inputEl.disabled = false; sendBtn.disabled = false; micBtn.disabled = false;
       const res = await fetch(`/api/v1/threads/${tid}`, { headers: HEADERS });
       const data = await res.json();
       if (!data.turns || data.turns.length === 0) {
@@ -1316,37 +1335,48 @@
       const btn = document.getElementById("callTalkBtn");
 
       overlay.classList.add("active");
-      callActive = true;
+      callActive = false;
       callMuted = false;
       callBusy = false;
+      btn.style.display = "none";
       btn.classList.remove("listening");
-      btn.innerHTML = "🎙 المايك مفتوح (تحدث الآن)";
-      statusEl.textContent = "جاري الاتصال...";
-
-      callSeconds = 0; timerEl.textContent = "00:00";
+      btn.onclick = toggleCallTurn;
+      statusEl.textContent = "جاري طلب إذن الميكروفون...";
+      timerEl.textContent = "00:00";
       clearInterval(callTimer);
-      callTimer = setInterval(() => {
-        callSeconds++;
-        timerEl.textContent = `${String(Math.floor(callSeconds / 60)).padStart(2, "0")}:${String(callSeconds % 60).padStart(2, "0")}`;
-      }, 1000);
 
       try {
-        callStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        callStream = await navigator.mediaDevices.getUserMedia({
+          audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true }
+        });
         callAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
         const src = callAudioCtx.createMediaStreamSource(callStream);
         callAnalyser = callAudioCtx.createAnalyser();
         callAnalyser.fftSize = 1024;
         src.connect(callAnalyser);
       } catch (err) {
-        statusEl.textContent = "تعذر الوصول للميكروفون — اسمح للمتصفح أولاً";
+        statusEl.textContent = "تعذر الوصول للميكروفون — اسمح للمتصفح بالوصول للمايك أو كمّل كتابة";
+        btn.style.display = "flex";
+        btn.innerHTML = "💬 كمّل كتابة";
+        btn.onclick = () => { closeVoiceCall(); inputEl.focus(); };
         return;
       }
 
+      callActive = true;
+      callGeneration = 0;
+      statusEl.textContent = "جاري الاتصال...";
+      callSeconds = 0;
+      callTimer = setInterval(() => {
+        callSeconds++;
+        timerEl.textContent = `${String(Math.floor(callSeconds / 60)).padStart(2, "0")}:${String(callSeconds % 60).padStart(2, "0")}`;
+      }, 1000);
+
+      // Connect fast WS relay immediately (no 3.5s session probe delay)
       const proto = location.protocol === "https:" ? "wss:" : "ws:";
-      callWs = new WebSocket(`${proto}//${location.host}/api/v1/voice/call/ws/${threadId}?debug_user=user1`);
+      callWs = new WebSocket(`${proto}//${location.host}/api/v1/voice/call/ws/${threadId}?debug_user=user1&language=auto`);
 
       callWs.onopen = () => {
-        statusEl.textContent = "متصل — تكلّم مباشرة، سأرد عليك تلقائياً";
+        statusEl.textContent = "متصل — تكلّم براحتك، سأرد عليك تلقائياً";
         startHandsFreeTurn();
       };
 
@@ -1354,9 +1384,10 @@
         const data = JSON.parse(ev.data);
         if (data.error) {
           callBusy = false;
+          callAiSpeaking = false;
           orb.classList.remove("speaking"); wave.classList.remove("active");
           statusEl.textContent = "⚠️ " + data.error;
-          setTimeout(() => { if (callActive && !callMuted) startHandsFreeTurn(); }, 800);
+          setTimeout(() => { if (callActive && !callMuted && !callAiSpeaking) startHandsFreeTurn(); }, 700);
           return;
         }
         if (data.type === "transcript" && data.transcript) {
@@ -1371,20 +1402,27 @@
         if (data.directive && data.directive.action !== "SHOW_CHAT") renderDirective(data.directive);
 
         if (data.audio_base64) {
-          statusEl.textContent = "🔊 المساعد يتحدث الآن...";
+          const myGen = callGeneration;
+          callAiSpeaking = true;
+          statusEl.textContent = "🔊 المساعد يتحدث (تكلّم لمقاطعته في أي وقت)";
           orb.classList.add("speaking"); wave.classList.add("active");
+          startBargeInMonitor(myGen);
           playMp3Base64(data.audio_base64, () => {
+            if (myGen !== callGeneration) return;
+            stopBargeInMonitor();
+            callAiSpeaking = false;
             orb.classList.remove("speaking"); wave.classList.remove("active");
             callBusy = false;
             if (callActive && !callMuted) {
-              statusEl.textContent = "🎙 دورك — تكلّم مباشرة...";
+              statusEl.textContent = "🎙 دورك — تكلّم براحتك...";
               startHandsFreeTurn();
             }
           });
         } else {
           callBusy = false;
+          callAiSpeaking = false;
           if (callActive && !callMuted) {
-            statusEl.textContent = "🎙 دورك — تكلّم مباشرة...";
+            statusEl.textContent = "🎙 دورك — تكلّم براحتك...";
             startHandsFreeTurn();
           }
         }
@@ -1392,15 +1430,72 @@
 
       callWs.onclose = () => {
         callBusy = false;
+        callAiSpeaking = false;
         cancelAnimationFrame(callVadRaf);
+        stopBargeInMonitor();
         orb.classList.remove("speaking"); wave.classList.remove("active");
         if (callActive) statusEl.textContent = "انقطع الاتصال — أغلق المكالمة وأعد فتحها";
       };
       callWs.onerror = () => { statusEl.textContent = "تعذر الاتصال بالمكالمة"; };
     }
 
+    function interruptAiSpeech() {
+      if (!callAiSpeaking && !callBusy) return;
+      callGeneration++;
+      callAiSpeaking = false;
+      callBusy = false;
+      stopBargeInMonitor();
+      globalAudio.pause();
+      globalAudio.currentTime = 0;
+      globalAudio.onended = null;
+      document.getElementById("callOrb").classList.remove("speaking");
+      document.getElementById("callWave").classList.remove("active");
+      if (callActive && !callMuted) {
+        document.getElementById("callStatus").textContent = "🎙 قاطعتني — اتفضّل كمّل كلامك...";
+        startHandsFreeTurn();
+      }
+    }
+
+    function stopBargeInMonitor() {
+      if (callBargeRaf) { cancelAnimationFrame(callBargeRaf); callBargeRaf = null; }
+    }
+
+    function startBargeInMonitor(myGen) {
+      stopBargeInMonitor();
+      if (!callAnalyser || !callActive || callMuted) return;
+      const buf = new Uint8Array(callAnalyser.fftSize);
+      const BARGE_THRESHOLD = 14;
+      const armedAt = performance.now() + 220;
+      let sustainStart = 0;
+
+      const check = () => {
+        if (!callActive || callMuted || !callAiSpeaking || myGen !== callGeneration) return;
+        const now = performance.now();
+        if (now >= armedAt) {
+          callAnalyser.getByteTimeDomainData(buf);
+          let sum = 0;
+          for (let i = 0; i < buf.length; i++) {
+            const d = buf[i] - 128;
+            sum += d * d;
+          }
+          const rms = Math.sqrt(sum / buf.length);
+          if (rms > BARGE_THRESHOLD) {
+            if (!sustainStart) sustainStart = now;
+            if (now - sustainStart >= 100) {
+              interruptAiSpeech();
+              return;
+            }
+          } else {
+            sustainStart = 0;
+          }
+        }
+        callBargeRaf = requestAnimationFrame(check);
+      };
+      callBargeRaf = requestAnimationFrame(check);
+    }
+
     function startHandsFreeTurn() {
-      if (!callActive || callMuted || callBusy || !callStream || !callWs || callWs.readyState !== WebSocket.OPEN) return;
+      if (!callActive || callMuted || callBusy || callAiSpeaking || !callStream || !callWs || callWs.readyState !== WebSocket.OPEN) return;
 
       const statusEl = document.getElementById("callStatus");
       const wave = document.getElementById("callWave");
@@ -1414,10 +1509,13 @@
       callRecorder.onstop = async () => {
         cancelAnimationFrame(callVadRaf);
         wave.classList.remove("active");
-        if (!callActive || callMuted || !callSpeakingDetected) return;
+        if (!callActive || callMuted || !callSpeakingDetected) {
+          if (callActive && !callMuted && !callBusy && !callAiSpeaking) startHandsFreeTurn();
+          return;
+        }
         const blob = new Blob(callChunks, { type: "audio/webm" });
-        if (blob.size < 800) {
-          if (callActive && !callMuted) startHandsFreeTurn();
+        if (blob.size < 1200) {
+          if (callActive && !callMuted && !callAiSpeaking) startHandsFreeTurn();
           return;
         }
         callBusy = true;
@@ -1429,12 +1527,13 @@
 
       callRecorder.start();
       const buf = new Uint8Array(callAnalyser.fftSize);
-      const THRESHOLD = 14;       // Voice activity sensitivity
-      const SILENCE_MS = 1050;    // Auto-send after ~1.05s of silence
-      const MIN_SPEECH_MS = 350;  // Ignore brief clicks/noise
+      const START_THRESHOLD = 18; // Volume to start speech
+      const KEEP_THRESHOLD = 9;   // Lower threshold while speaking so soft syllables don't cut off
+      const SILENCE_MS = 1000;    // Fast 1.0s silence detection for snappy voice replies
+      const MIN_SPEECH_MS = 400;  // Ignore brief clicks/coughs
 
       const monitor = () => {
-        if (!callActive || callMuted || callBusy || !callRecorder || callRecorder.state !== "recording") return;
+        if (!callActive || callMuted || callBusy || callAiSpeaking || !callRecorder || callRecorder.state !== "recording") return;
         callAnalyser.getByteTimeDomainData(buf);
         let sum = 0;
         for (let i = 0; i < buf.length; i++) {
@@ -1444,12 +1543,13 @@
         const rms = Math.sqrt(sum / buf.length);
         const now = performance.now();
 
-        if (rms > THRESHOLD) {
+        const activeThresh = callSpeakingDetected ? KEEP_THRESHOLD : START_THRESHOLD;
+        if (rms > activeThresh) {
           if (!callSpeakingDetected) {
             callSpeakingDetected = true;
             callSpeechStart = now;
             wave.classList.add("active");
-            statusEl.textContent = "🎙 جاري الاستماع إليك...";
+            statusEl.textContent = "🎙 سامعك — كمّل كلامك براحتك...";
           }
           callSilenceStart = 0;
         } else if (callSpeakingDetected) {
@@ -1460,6 +1560,7 @@
               return;
             } else {
               callSpeakingDetected = false;
+              callSilenceStart = 0;
               wave.classList.remove("active");
             }
           }
@@ -1495,8 +1596,10 @@
     function closeVoiceCall() {
       callActive = false;
       callBusy = false;
+      callAiSpeaking = false;
       clearInterval(callTimer);
       cancelAnimationFrame(callVadRaf);
+      stopBargeInMonitor();
       if (callRecorder && callRecorder.state === "recording") {
         callSpeakingDetected = false;
         callRecorder.stop();
@@ -1510,10 +1613,63 @@
         callAudioCtx = null;
       }
       if (callWs) { callWs.close(); callWs = null; }
+      if (callDc) { try { callDc.close(); } catch (e) {} callDc = null; }
+      if (callPc) { try { callPc.close(); } catch (e) {} callPc = null; }
+      if (callRemoteAudio) { callRemoteAudio.srcObject = null; callRemoteAudio = null; }
       globalAudio.pause();
       document.getElementById("callWave").classList.remove("active");
       document.getElementById("callOverlay").classList.remove("active");
       loadHistorySidebar();
+    }
+
+    async function startRealtimeWebRTC(ephemeralKey, modelName) {
+      const statusEl = document.getElementById("callStatus");
+      const orb = document.getElementById("callOrb");
+      const wave = document.getElementById("callWave");
+      try {
+        callPc = new RTCPeerConnection();
+        callRemoteAudio = document.createElement("audio");
+        callRemoteAudio.autoplay = true;
+        callPc.ontrack = (e) => { callRemoteAudio.srcObject = e.streams[0]; };
+        callStream.getTracks().forEach(t => callPc.addTrack(t, callStream));
+
+        callDc = callPc.createDataChannel("oai-events");
+        callDc.onmessage = (ev) => {
+          try {
+            const msg = JSON.parse(ev.data);
+            if (msg.type === "input_audio_buffer.speech_started") {
+              orb.classList.remove("speaking"); wave.classList.add("active");
+              statusEl.textContent = "🎙 سامعك — اتكلم براحتك...";
+            } else if (msg.type === "response.audio.delta" || msg.type === "response.created") {
+              orb.classList.add("speaking"); wave.classList.add("active");
+              statusEl.textContent = "🔊 المساعد يتحدث (تكلّم لمقاطعته فوراً)";
+            } else if (msg.type === "response.done") {
+              orb.classList.remove("speaking"); wave.classList.remove("active");
+              statusEl.textContent = "🎙 دورك — تكلّم مباشرة...";
+            } else if (msg.type === "conversation.item.input_audio_transcription.completed" && msg.transcript) {
+              addBubble("📞 " + msg.transcript.trim(), "user");
+            } else if (msg.type === "response.audio_transcript.done" && msg.transcript) {
+              addBubble(msg.transcript.trim(), "bot");
+            }
+          } catch (e) {}
+        };
+
+        const offer = await callPc.createOffer();
+        await callPc.setLocalDescription(offer);
+        const sdpResp = await fetch(`https://api.openai.com/v1/realtime?model=${encodeURIComponent(modelName)}`, {
+          method: "POST",
+          body: offer.sdp,
+          headers: { Authorization: `Bearer ${ephemeralKey}`, "Content-Type": "application/sdp" },
+        });
+        if (!sdpResp.ok) throw new Error("Realtime SDP failed");
+        const answer = { type: "answer", sdp: await sdpResp.text() };
+        await callPc.setRemoteDescription(answer);
+        statusEl.textContent = "⚡ متصل صوتياً مباشرة — تكلّم الآن";
+        return true;
+      } catch (e) {
+        if (callPc) { try { callPc.close(); } catch (_) {} callPc = null; }
+        return false;
+      }
     }
 
     async function openLawyerProfile(lawyerId, showContact = false, fallbackName = "") {
@@ -1560,12 +1716,17 @@
       if (!txt) { statusEl.textContent = "اكتب رسالة أولاً."; return; }
       statusEl.textContent = "✓ تم إرسال رسالتك إلى المحامي بنجاح (سيتم إشعارك فور الرد).";
       document.getElementById("pmMessageText").value = "";
+      const lawyerName = document.getElementById("pmName")?.textContent || "المحامي";
+      addBubble(`✓ تم إرسال رسالتك إلى ${lawyerName}: «${txt}»`, "bot");
+      setTimeout(() => { closeProfileModal(); statusEl.textContent = ""; }, 1200);
     }
 
-    async function confirmOrder(orderId) {
+    async function confirmOrder(orderId, btnEl) {
+      if (btnEl) { btnEl.disabled = true; btnEl.textContent = "جاري التأكيد..."; }
       const res = await fetch(`/api/v1/orders/${orderId}/confirm`, { method: "POST", headers: HEADERS });
       const data = await res.json();
-      addBubble("تم استلام الدفع — طلبك مؤكد. سيتواصل معك المحامي قريباً.", "bot");
+      const msg = data.directive?.payload?.message || "تم تأكيد الدفع وحجز المحامي بنجاح. تم إرسال ملخص قضيتك للمحامي وسيتواصل معك خلال 24 ساعة.";
+      addBubble(msg, "bot");
       renderDirective(data.directive);
     }
 
