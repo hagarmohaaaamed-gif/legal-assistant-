@@ -110,6 +110,17 @@ def _token_overlap(needle: str, haystack: str) -> bool:
     return bool(n_words & h_words)
 
 
+_NON_SAUDI_KEYWORDS = (
+    "مصر", "القاهرة", "الجيزة", "الإسكندرية", "الاسكندرية",
+    "الإمارات", "الامارات", "دبي", "أبوظبي", "ابوظبي", "الشارقة",
+)
+
+
+def _is_saudi_jurisdictions(jurisdictions: list[str]) -> bool:
+    joined = " ".join(jurisdictions or [])
+    return not any(k in joined for k in _NON_SAUDI_KEYWORDS)
+
+
 class LawyerRepository:
     def __init__(self, path: Path = COMPANY_LAWYERS_PATH):
         resolved = _resolve_lawyers_path(path)
@@ -119,10 +130,12 @@ class LawyerRepository:
         self.load_records(rows)
 
     def load_records(self, rows: list[dict]) -> None:
-        """Load or refresh lawyer records (from JSON or Backend API)."""
+        """Load or refresh Saudi-only lawyer records (from JSON or Backend API)."""
         loaded: dict[str, Lawyer] = {}
         for raw in rows:
             data = _normalize(raw)
+            if not _is_saudi_jurisdictions(data.get("jurisdictions") or []):
+                continue
             lawyer_id = data["id"]
             if lawyer_id in loaded:
                 raise ValueError(f"Duplicate lawyer id {lawyer_id}")
