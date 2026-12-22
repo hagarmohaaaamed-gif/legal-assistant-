@@ -773,11 +773,40 @@ async def intake_node(state: AgentState) -> dict[str, Any]:
 
     clarify_turns = int(state.get("clarify_turns") or 0) + 1
 
-    explicit_recommend_now = any(
-        kw in user_text
-        for kw in ("رشح لي", "رشّح لي", "اعرض لي محامين", "أبغى محامين الآن", "ابغى محامين الحين", "ابغى محامين الآن")
+    _ai_msgs = [str(m.content or "") for m in (state.get("messages") or []) if isinstance(m, AIMessage)]
+    last_ai_text = _ai_msgs[-1] if _ai_msgs else ""
+    bot_asked_to_recommend = any(
+        k in last_ai_text for k in ("هل ترغب", "هل تريد", "أرشّح لك", "نرشح لك", "أرشح لك", "recommend")
     )
-    if explicit_recommend_now and case_ready_for_match(merged_case, widen_jurisdiction=widen_j):
+    affirmative_reply = user_text.strip().lower().strip("!.؟، ") in {
+        "نعم", "ايوة", "أيوه", "ايوه", "أكيد", "اكيد", "تمام", "موافق", "يلا", "حسناً", "حسنا", "yes", "ok", "sure",
+    }
+    explicit_recommend_now = (
+        any(
+            kw in user_text
+            for kw in ("رشح لي", "رشّح لي", "اعرض لي محامين", "أبغى محامين الآن", "ابغى محامين الحين", "ابغى محامين الآن")
+        )
+        or (bot_asked_to_recommend and affirmative_reply)
+    )
+    if explicit_recommend_now and merged_case.get("practice_area"):
+        merged_case["confirmed_summary"] = True
+        if not (merged_case.get("jurisdiction") or "").strip() and not widen_j:
+            ask_city = (
+                f"{pii_notice}To recommend the best 3 lawyers for you right now, **which city are you in?**"
+                if user_lang == "en"
+                else f"{pii_notice}عشان أرشّح لك أنسب 3 محامين الآن، **في أي مدينة أنت حالياً؟**"
+            )
+            return {
+                "messages": [AIMessage(content=ask_city)],
+                "case": merged_case,
+                "clarify_turns": clarify_turns,
+                "directive": UIDirective(
+                    action=UIAction.SHOW_CHAT,
+                    payload={"message": ask_city, "case": merged_case},
+                    suggested_replies=[WIDEN_JURISDICTION] if user_lang == "ar" else ["Any city"],
+                ).model_dump(mode="json"),
+                "stage": "intake",
+            }
         merged_case["confirmed_summary"] = True
 
     # Never auto-match on an off-topic refusal, advice refusal, FAQ answer, confusion explanation, or illegal/safety
@@ -790,7 +819,7 @@ async def intake_node(state: AgentState) -> dict[str, Any]:
     can_match_now = analysis.reply_mode not in blocked_modes
 
     ready = can_match_now and (
-        ((analysis.is_complete or explicit_recommend_now) and case_ready_for_match(merged_case, widen_jurisdiction=widen_j))
+        ((analysis.is_complete or explicit_recommend_now or bool(merged_case.get("confirmed_summary"))) and case_ready_for_match(merged_case, widen_jurisdiction=widen_j))
         or (clarify_turns >= settings.max_clarify_turns and bool(merged_case.get("practice_area")))
     )
 
