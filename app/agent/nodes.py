@@ -189,6 +189,31 @@ async def intake_node(state: AgentState) -> dict[str, Any]:
             "stage": "intake",
         }
 
+    # 0.5) Identity / "are you human or AI?" question
+    _low_u = user_text.lower()
+    if any(
+        kw in _low_u
+        for kw in (
+            "بشر ولا روبوت", "انسان ولا روبوت", "إنسان ولا روبوت", "انت روبوت", "أنت روبوت",
+            "ذكاء اصطناعي", "who are you", "are you human", "are you a bot", "are you ai",
+            "مين المحامي اللي بيرد", "من يرد علي",
+        )
+    ):
+        msg = (
+            f"{pii_notice}I am a legal AI assistant designed to understand your issue and connect you with a licensed human lawyer. The lawyer you choose from the cards is the one who will contact you and respond personally."
+            if user_lang == "en"
+            else f"{pii_notice}أنا مساعد ذكاء اصطناعي قانوني، دوري فهم مشكلتك وتوصيلك بأنسب محامٍ بشري مرخّص. والمحامي الذي تختاره من البطاقات هو من يتواصل معك ويرد عليك شخصياً خلال 24 ساعة."
+        )
+        return {
+            "messages": [AIMessage(content=msg)],
+            "directive": UIDirective(
+                action=UIAction.SHOW_CHAT,
+                payload={"message": msg},
+                suggested_replies=["لدي قضية أحتاج فيها محامياً"] if user_lang == "ar" else ["I have a legal issue"],
+            ).model_dump(mode="json"),
+            "stage": "intake",
+        }
+
     # 1) Self-harm / suicide crisis (highest priority — global resources, no country assumption)
     if is_self_harm(user_text):
         if user_lang == "en":
@@ -714,21 +739,22 @@ async def intake_node(state: AgentState) -> dict[str, Any]:
         temperature=0.35,
     )
 
-    # Detect multi-topic mixing before merging
+    # Detect multi-topic mixing before merging (unless user is correcting or explicitly picking one topic now)
     old_area = existing_case.get("practice_area")
     new_area = analysis.case.practice_area
+    explicit_single_topic = any(
+        kw in user_text
+        for kw in (
+            "بس", "فقط", "تغيير", "بدلاً", "بدل", "نعم", "ليس", "مش ", "مو ",
+            "وإنما", "وانما", "أقصد", "اقصد", "غلط", "تصحيح",
+        )
+    )
     if (
         old_area
         and new_area
         and old_area != new_area
         and analysis.reply_mode in ("collect", "confirm_summary")
-        and not any(
-            kw in user_text
-            for kw in (
-                "تغيير", "بدلاً", "بدل", "نعم", "ليس", "مش ", "مو ",
-                "وإنما", "وانما", "أقصد", "اقصد", "غلط", "تصحيح",
-            )
-        )
+        and not explicit_single_topic
     ):
         topic_a = dict(existing_case)
         topic_b = analysis.case.model_dump(mode="json")
@@ -749,6 +775,13 @@ async def intake_node(state: AgentState) -> dict[str, Any]:
                 suggested_replies=[old_area, new_area],
             ).model_dump(mode="json"),
             "stage": "intake",
+        }
+
+    if old_area and new_area and old_area != new_area and explicit_single_topic:
+        existing_case = {
+            k: existing_case.get(k)
+            for k in ("jurisdiction", "currency", "preferred_language")
+            if existing_case.get(k)
         }
 
     merged_case = _merge_case(existing_case, analysis.case)
@@ -903,14 +936,22 @@ async def recommend_node(state: AgentState) -> dict[str, Any]:
 
     widened_for_count = False
     if len(candidates) < settings.max_candidates and jurisdiction and not widen_j:
+        _COUNTRY_GROUPS = (
+            {"الرياض", "جدة", "الدمام", "مكة", "المدينة", "الخبر", "الطائف", "أبها", "تبوك", "السعودية", "المملكة"},
+            {"القاهرة", "الجيزة", "الإسكندرية", "الاسكندرية", "المنصورة", "طنطا", "مصر"},
+            {"دبي", "أبوظبي", "الشارقة", "الإمارات"},
+        )
+        _target_group = next((g for g in _COUNTRY_GROUPS if jurisdiction in g), set())
         extra = await search_lawyers_impl(
             query=query,
             practice_area=case.get("practice_area"),
             jurisdiction=None,
             max_hourly_rate=max_rate,
             language=case.get("preferred_language"),
-            top_k=fetch_k,
+            top_k=60,
         )
+        if _target_group:
+            extra.sort(key=lambda c: 0 if any(j in _target_group for j in (c.get("jurisdictions") or [])) else 1)
         seen_c = {c["lawyer_id"] for c in candidates}
         for c in extra:
             if (
@@ -1143,7 +1184,10 @@ async def selection_node(state: AgentState) -> dict[str, Any]:
         }
 
     if intent.intent == "refine_case":
-        return await intake_node({**state, "stage": "intake", "pending_confirm_lawyer_id": None})
+        res = await intake_node({**state, "stage": "intake", "pending_confirm_lawyer_id": None})
+        if res.get("stage") == "recommending":
+            return await recommend_node({**state, **res})
+        return res
 
     if intent.intent == "select" and intent.lawyer_id:
         lawyer = lawyers_repo.get(intent.lawyer_id)
@@ -1227,6 +1271,25 @@ async def selection_node(state: AgentState) -> dict[str, Any]:
                 "directive": directive,
                 "stage": "selecting",
             }
+
+    # Handle refinement of gender, budget, city, or switching to a brand new legal topic while cards are shown
+    _has_gender_refine = bool(re.search(r"(?:^|\s)(?:بنت|أنثى|انثى|بنات|امرأة|امراة|محامية|محاميه|محاميات|رجل|ذكر)(?:\s|$|[،.!؟])", user_text))
+    _budget_m = re.search(r"(\d{2,5})\s*(?:ريال|ر\.س|جنيه|دولار|درهم|sar|egp|usd|aed)?", user_text, re.IGNORECASE)
+    _has_budget_refine = bool(_budget_m) and any(k in user_text for k in ("ميزاني", "سعر", "ريال", "جنيه", "دولار", "حد أقصى", "أقل من"))
+    if _has_gender_refine or _has_budget_refine:
+        if any(k in user_text for k in ("ابتزاز", "طلاق", "خلع", "فصل", "شركة", "إيجار", "ايجار", "سرقة", "تزوير", "يضربني")):
+            res = await intake_node({**state, "stage": "intake", "pending_confirm_lawyer_id": None})
+            if res.get("stage") == "recommending":
+                return await recommend_node({**state, **res})
+            return res
+        updated_case = dict(case)
+        if re.search(r"(?:^|\s)(?:بنت|أنثى|انثى|بنات|امرأة|امراة|محامية|محاميه|محاميات)(?:\s|$|[،.!؟])", user_text):
+            updated_case["preferred_gender"] = "female"
+        elif re.search(r"(?:^|\s)(?:رجل|ذكر)(?:\s|$|[،.!؟])", user_text):
+            updated_case["preferred_gender"] = "male"
+        if _has_budget_refine and _budget_m:
+            updated_case["budget_max_hourly"] = float(_budget_m.group(1))
+        return await recommend_node({**state, "case": updated_case, "widen_budget": False, "excluded_lawyer_ids": []})
 
     # If the user asks a general/preparation question while lawyer cards are shown, answer naturally like ChatGPT!
     msg = ""
