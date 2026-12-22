@@ -97,7 +97,7 @@ async def search_lawyers_impl(
             score += 0.15 * min(l.years_experience / 20, 1)
         results.append({
             "lawyer_id": l.id, "name": l.name, "headline": l.headline, "photo_url": l.photo_url,
-            "practice_areas": l.practice_areas, "languages": l.languages,
+            "practice_areas": l.practice_areas, "jurisdictions": l.jurisdictions, "languages": l.languages,
             "hourly_rate": l.hourly_rate, "currency": l.currency, "rating": l.rating,
             "years_experience": l.years_experience,
             "match_score": round(score, 3), "constraints_relaxed": relaxed,
